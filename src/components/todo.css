@@ -1,0 +1,42 @@
+/* Main container */
+div {
+  text-align: center;
+}
+
+/* Title */
+h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+/* Input row */
+div > input {
+  padding: 8px;
+  margin: 5px;
+  width: 180px;
+}
+
+/* Add button */
+button {
+  padding: 8px 15px;
+  margin-left: 5px;
+  background-color: green;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* Todo list rows */
+div > div {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  align-items: center;
+  margin: 10px auto;
+  width: 60%;
+}
+
+/* Delete button */
+div > div button {
+  background-color: red;
+  padding: 6px 10px;
+}
